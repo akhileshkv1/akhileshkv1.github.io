@@ -1,0 +1,7 @@
+{
+  "latest_version_code": 1,
+  "min_version_code": 1,
+  "title": "Update Required",
+  "message": "A new version of MouseBrowser is available. Please update to continue using the app.",
+  "update_url": "https://YOUR_GITHUB_USERNAME.github.io/privacy.html"
+}
